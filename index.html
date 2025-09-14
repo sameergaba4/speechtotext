@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice-to-Text Accuracy Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🗣️ Voice-to-Text Accuracy Trainer</h1>
+        <div class="controls">
+            <button id="new">New</button>
+            <button id="start">Start</button>
+            <button id="pause-resume">Pause</button>
+            <button id="stop">Stop</button>
+            <button id="compare">Compare</button>
+        </div>
+        <div class="display-area">
+            <div class="timer-box">
+                <span id="timer">00:00:00</span>
+            </div>
+            <div class="accuracy-box">
+                <span id="accuracy">Accuracy: 0%</span>
+            </div>
+        </div>
+        <div class="text-boxes">
+            <div class="text-box">
+                <h2>Source Text</h2>
+                <textarea id="source-text" placeholder="Paste or type the text you want to speak here..."></textarea>
+            </div>
+            <div class="text-box">
+                <h2>Your Transcription</h2>
+                <textarea id="user-text" placeholder="Your spoken words will appear here..."></textarea>
+            </div>
+        </div>
+        <div class="results">
+            <h2>Incorrect Words</h2>
+            <textarea id="incorrect-words" readonly placeholder="Incorrectly transcribed words will appear here..."></textarea>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
